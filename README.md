@@ -1,0 +1,2 @@
+# shamshodmuxitdinov
+salom copilot
